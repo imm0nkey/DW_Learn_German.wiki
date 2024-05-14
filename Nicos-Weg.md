@@ -1,6 +1,53 @@
 # Welcome to A1!
-## Hallo! - Greetings Informal and formal
+## Hallo! - Greetings Informal and formal                 
+**Guten Morgen, Herr Müller, wie geht es Ihnen?**                 
+Good morning, Mr.Müller, how are you?        
+**Guten Morgen, Frau Schneider. Danke, gut! Und Ihnen?**              
+Good morning, Ms.Schneider. Thanks, good! And you?                   
+**Guten Tag, Frau Kamp.**               
+Hello, Ms.Kamp.                 
+**Guten Tag! Wie geht es Ihnen?**          
+Good day! How are you doing?            
+**Sehr gut, danke. Und Ihnen?**              
+Very good, thank you. And you?                   
+**Hey, Lena! Na, wie geht's?**                  
+Hey, Lena! Hey, how are you?        
+**Hallo, Opa!**              
+Hello, Grandpa!              
+**Hallo, Sarah. Wie geht's dir?**             
+Hello, Sarah. How are you doing?                    
+**Hi, Tom! Super, danke.**                
+Hi, Tom! Great, thank you.                  
+**Und dir?**               
+And you?       
+**Oh, schön!**         
+Oh, nice!          
+**Hm?**         
+Hm?          
+**Die Tasche ist schön!**                
+The bag is beautiful!          
+**Entschuldigung? Schön?**         
+Excuse me? Nice?            
+**Ja, die Tasche!**      
+Yes, the bag!                           
+**Emma, komm jetzt! Entschuldigung!**
+Emma, come now! Excuse me!           
+**Adalbert-Stifter-Straße ...**               
+Adalbert Stifter Street ...            
+**Wo ist Nico?**              
+Where is Nico?                                            
+**Mit wem spricht Nico?**                   
+Who is Nico talking to?       
+**Was hörst du? Zwei Antworten sind richtig.**            
+What do you hear? Two answers are correct.             
+**Welche Begrüßung passt besser?**            
+Which greeting is better?              
+**Wähl die richtige Frage.**              
+Choose the correct quetion.         
+
 ## Kein Problem! - Basic words in German
+
+
 ## Tschüss! - Saying goodbye Informal and formal
 ## Von A bis Z - Spelling  
 
