@@ -46,7 +46,38 @@ Which greeting is better?
 Choose the correct quetion.         
 
 ## Kein Problem! - Basic words in German
-
+**Hallo!**                   
+Hello!                 
+**Mist!**                 
+Damn!                  
+**Ja, ich bin gut angekommen.**                 
+Yes, I arrived safely.                          
+**Du kannst mir die Unterlagen für das Meeting im Hotel hinterlegen.**                 
+You can leave me the documents for the meeting at the hotel.           
+**Cool! Noch mal!**                              
+Cool! Again!                  
+**Ins Zentrum bitte. Zum Königshof.**                  
+To the center please. To the royal court.                  
+**Ins Zentrm. Zum Königshof.**   
+In the center. To the royal court.              
+**Ins Restaurant Königshof oder zum Hotel Königshof?**                  
+To the Restaurant Königshof or to the Hotel Königshof?                    
+**Hotel Königshof.**                   
+Hotel Königshof.            
+**Okay, kein Problem.**            
+Okay, no problem.                 
+**Hey, stopp!**            
+Hey, stop!            
+**Was passt zusammen? Ordne zu.**                
+What fits together? Match together.                      
+**Wähl die fehlenden Wörter in der richtigen Reihenfolge aus.**              
+Select the missing words in the correct order.                 
+**Bring die Buchstaben in die richtige Reihenfolge.**               
+Put hte letters in the correct order.                 
+**Das ist Eva Zimmermann (26). Sie studiert im 8. Semester. Evas Hobbys sind Tennis und Gitarre spielen.**           
+This is Eva Zimmermann (26). She is studying in the 8th semester. Eva's hobbies are tennis and playing the guitar.                  
+**Peter Stein (42) ist Pilot bei der Lufthansa und wohnt mit seiner Familie in Frankfurt. Peters Hobbys sind Fußball und Theater.**              
+Peter Stein (42) is a polot for Lufthansa and lives with his family in Frankfurt. Peter's hobbies are football and theater.               
 
 ## Tschüss! - Saying goodbye Informal and formal
 ## Von A bis Z - Spelling  
