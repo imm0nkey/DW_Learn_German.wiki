@@ -79,7 +79,44 @@ This is Eva Zimmermann (26). She is studying in the 8th semester. Eva's hobbies 
 **Peter Stein (42) ist Pilot bei der Lufthansa und wohnt mit seiner Familie in Frankfurt. Peters Hobbys sind Fußball und Theater.**              
 Peter Stein (42) is a polot for Lufthansa and lives with his family in Frankfurt. Peter's hobbies are football and theater.               
 
-## Tschüss! - Saying goodbye Informal and formal
+## Tschüss! - Saying goodbye Informal and formal     
+**Tschüss, Martina. Gute Reise!**
+Bye, Martina. Bon Voyage!                
+**Mach's gut, Herbert. Bis bald!**
+Take care, Herbert. See you soon!            
+**Tschüss!**               
+Bye!                
+**Auf Wiedersehen, Herr Tillmanns. Gute Reise!**            
+Goodbye, Mr.Tillmanns. Bon Voyage!                 
+**Danke schön! Auf Wiedersehen, Frau Scholl.**             
+Thank you very much! Goodbye, Ms.Scholl.                   
+**Alles okay?**
+Everything okay?                     
+**Brauchst du Hilfe?**                 
+Do you need help?                
+**Hilfe, help? Do you need help?**              
+Help, help? Do you need help?               
+**Ja! Hilfe!**               
+Yes! Help!                   
+**Wo ist die Tasche?**           
+Where is the bag?                      
+**Die Tasche ist gone in the Taxi!**             
+The bag is gone in the taxi!                 
+**Die Tasche ist weg in dem Taxi?**           
+The bag is gone in the taxi?                
+**Wohin willst du?**             
+Where do you want to go?             
+**Wohin? Willst du ins Zentrum?**                           
+Where? Do you want to go to the center?                    
+**Zentrum, ja!**                 
+Center, yes!                   
+**Welcher Text passt zum Bild?**                     
+Which text matches the image?                       
+**Wähl die richtige Antwort.**                 
+Choose the correct answer.                      
+**Wähl die fehlenden Wörter in der richtigen Reihenfolge aus.**               
+Select the missing words in the correct order.                 
+
 ## Von A bis Z - Spelling  
 
 # 1 Meeting people
