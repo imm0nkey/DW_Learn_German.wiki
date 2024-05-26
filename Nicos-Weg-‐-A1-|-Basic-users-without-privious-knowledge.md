@@ -118,6 +118,56 @@ Choose the correct answer.
 Select the missing words in the correct order.                 
 
 ## Von A bis Z - Spelling  
+**Yara.**               
+Yara.                         
+**Wer ist Yara?**          
+Who is Yara?                
+**Meine ... aunt?**                 
+My ... aunt?               
+**Deine Tante?**                               
+Your aunt?                   
+**Nicht schlecht! Du willst zu deiner Tante? Zu Yara?**           
+Not bad! Do you want to go to your aunt? To Yara?            
+**Hast du die Adresse? Adresse: Straße, Hausnummer?**          
+Do you have the address? Address: street, house number?                      
+**Andel ... Adelschiffstraße?**           
+Andel ... Adelschiffstraße?                        
+**Die kenn ich nicht ...**                         
+I don't know her ...                                                                
+**Komm, wir helfen dir!**               
+Come on, we help you!               
+**Yippie!**                 
+Yippee!                    
+**Emma!**                                 
+Emma!            
+**Mein Name ist Emma!**                    
+My name is Emma!              
+**Und das ist meine Tante.**                          
+And this is my aunt.                    
+**Deine Mama?**          
+Your mum?                     
+**Nein, Lisa ist nicht meine Mama. Sie ist meine Tante.**                 
+No, Lisa is not my mom. SHe is my aunt.                     
+**Meine Mama ...**                    
+My mum ...                     
+**... fliegt nach Amerika. Sie arbeitet da.**                      
+... flies to America. She works there.                    
+**Bitte!**                    
+Please!                         
+**Danke.**                  
+Thanks.             
+**Nico.**                
+Nico.                        
+**Mein Name ist Nico.**               
+My name is Nico.  
+**Hallo, Nico.**            
+
+**Hallo, Emma.**             
+
+
+
+
+
 
 # 1 Meeting people
 ## Ich heiße Emma - Introducing yourself Personal pronouns: ich, du
