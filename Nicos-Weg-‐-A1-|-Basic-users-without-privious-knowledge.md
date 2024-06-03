@@ -147,7 +147,7 @@ And this is my aunt.
 **Deine Mama?**          
 Your mum?                     
 **Nein, Lisa ist nicht meine Mama. Sie ist meine Tante.**                 
-No, Lisa is not my mom. SHe is my aunt.                     
+No, Lisa is not my mom. She is my aunt.                     
 **Meine Mama ...**                    
 My mum ...                     
 **... fliegt nach Amerika. Sie arbeitet da.**                      
@@ -161,14 +161,18 @@ Nico.
 **Mein Name ist Nico.**               
 My name is Nico.  
 **Hallo, Nico.**            
-
-**Hallo, Emma.**             
-
-
-
-
-
-
+Hello, Nico.               
+**Hallo, Emma.**              
+Hello, Emma.                        
+**Was sieht man im Video?**             
+What can you see in the video?                            
+**Emma? Wie schreibt man das?**       
+Emma? How do you spell that?                        
+**Hallo, wie ist dein Name?**     
+Hello, what's your name?                 
+**Bring die Wörter und Sätze in die richtige Reihenfolge.**              
+Put the words and senteces in the correct order.              
+   
 # 1 Meeting people
 ## Ich heiße Emma - Introducing yourself Personal pronouns: ich, du
 ## Das ist Nico - Introducing others
